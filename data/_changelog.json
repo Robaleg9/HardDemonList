@@ -3805,5 +3805,14 @@
 		"from_rank": 318,
 		"above": "dead_beat",
 		"below": null
+	},
+	{
+		"date": 1795891527,
+		"action": "lowered",
+		"name": "circus_dash_ii",
+		"to_rank": 319,
+		"from_rank": 12,
+		"above": "damage",
+		"below": "chromatic_winter"
 	}
 ]
