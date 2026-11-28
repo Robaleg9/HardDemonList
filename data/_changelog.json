@@ -3814,5 +3814,14 @@
 		"from_rank": 12,
 		"above": "damage",
 		"below": "chromatic_winter"
+	},
+	{
+		"date": 1795891616,
+		"action": "lowered",
+		"name": "despair",
+		"to_rank": 321,
+		"from_rank": 24,
+		"above": "distorzona",
+		"below": "deltafunk"
 	}
 ]
