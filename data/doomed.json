@@ -678,6 +678,12 @@
 			"link": "https://www.youtube.com/watch?v=bgErEYqwmIg",
 			"percent": 100,
 			"hz": 60
+		},
+		{
+			"user": 5479393028,
+			"link": "https://youtu.be/Gh_UwmGoJgE",
+			"percent": 100,
+			"hz": 480
 		}
 	]
 }

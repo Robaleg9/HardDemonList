@@ -1556,6 +1556,12 @@
 			"percent": 100,
 			"hz": 120,
 			"mobile": true
+		},
+		{
+			"user": 9486936084,
+			"link": "https://www.youtube.com/watch?v=GKyo9C74GHs",
+			"percent": 100,
+			"hz": 240
 		}
 	]
 }

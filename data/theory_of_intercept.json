@@ -311,6 +311,12 @@
 			"link": "https://www.youtube.com/watch?v=Fgfyui9_r40",
 			"percent": 100,
 			"hz": 60
+		},
+		{
+			"user": 3161285614,
+			"link": "https://youtu.be/MKHMFDig3ys?is=wdSUWmcuhkttqKqr",
+			"percent": 100,
+			"hz": 240
 		}
 	]
 }

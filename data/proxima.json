@@ -267,6 +267,12 @@
 			"percent": 100,
 			"hz": 60,
 			"mobile": true
+		},
+		{
+			"user": 3161285614,
+			"link": "https://youtu.be/PsfbMMkVVvU?is=C1Y17fMt9U1wZHFI",
+			"percent": 100,
+			"hz": 240
 		}
 	]
 }
