@@ -276,6 +276,13 @@
 			"link": "https://youtu.be/Is2h9PJqS3U?is=ZS8Khs56XPJ7C8nc",
 			"percent": 100,
 			"hz": 240
+		},
+		{
+			"user": 7226019399,
+			"link": "https://www.youtube.com/watch?v=gqoR9LMzYYM",
+			"percent": 100,
+			"hz": 120,
+			"mobile": true
 		}
 	]
 }
