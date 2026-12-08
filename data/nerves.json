@@ -208,6 +208,13 @@
 			"link": "https://youtu.be/r80emTmoEKg?is=o2QL86iezod-Vod4",
 			"percent": 100,
 			"hz": 240
+		},
+		{
+			"user": 6318413640,
+			"link": "https://youtu.be/zEgejeof2II",
+			"percent": 100,
+			"hz": 60,
+			"mobile": true
 		}
 	]
 }
