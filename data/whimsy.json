@@ -128,13 +128,6 @@
 			"link": "https://www.youtube.com/watch?v=bIDbKsIJz14&t=2540",
 			"percent": 100,
 			"hz": 240
-		},
-		{
-			"user": 4955808981,
-			"link": "https://youtu.be/gMcHhn_j5Gs?is=k8Vy5ym_HgUAleiM",
-			"percent": 100,
-			"hz": 120,
-			"mobile": true
-        }
+		}
 	]
 }
