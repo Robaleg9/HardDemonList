@@ -665,6 +665,13 @@
 			"link": "https://youtu.be/rkJSatKyCuA?is=bcj_prTSpL0wRxyG",
 			"percent": 100,
 			"hz": 240
+		},
+		{
+			"user": 3243302041,
+			"link": "https://m.youtube.com/watch?v=Ar0UNYomn9g",
+			"percent": 100,
+			"hz": 60,
+			"mobile": true
 		}
 	]
 }
