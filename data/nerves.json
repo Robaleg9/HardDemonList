@@ -215,6 +215,12 @@
 			"percent": 100,
 			"hz": 60,
 			"mobile": true
+		},
+		{
+			"user": 5479393028,
+			"link": "https://youtu.be/DtQk9KyZzRw",
+			"percent": 100,
+			"hz": 480
 		}
 	]
 }
