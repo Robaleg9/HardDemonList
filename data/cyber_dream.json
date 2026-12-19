@@ -256,6 +256,13 @@
 			"link": "https://youtu.be/QrNz3D2KWck?is=x8-unUhqQs9Sto_h",
 			"percent": 100,
 			"hz": 240
+		},
+		{
+			"user": 1798348615,
+			"link": "https://youtu.be/wSV7KeA2M0Y?is=F_MsxNtioI7d8CwR",
+			"percent": 100,
+			"hz": 60,
+			"mobile": true
 		}
 	]
 }
