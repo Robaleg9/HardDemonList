@@ -247,6 +247,12 @@
 			"link": "https://www.youtube.com/watch?v=U_0MnV69fC8",
 			"percent": 100,
 			"hz": 60
+		},
+		{
+			"user": 5479393028,
+			"link": "https://youtu.be/F_Tqb8dobEk",
+			"percent": 100,
+			"hz": 480
 		}
 	]
 }
